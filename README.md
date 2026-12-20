@@ -1,4 +1,4 @@
-<img width="1915" height="1137" alt="image" src="https://github.com/user-attachments/assets/4e4d51b4-45c4-462f-a887-84ec16e2bcef" /># PortalTab
+
 
 PortalTab is a small browser physics project. Open it in two windows and place the windows next to each other. A ball can then move from one window to the other.
 
@@ -88,6 +88,8 @@ The sender sets `ball` to `null` before sending the message. This means the firs
 Add screenshots from your own test run here. It is useful to include one image showing both windows with the portal active, and another showing the ball after it has moved to the second window.
 
 For example, save your images in a `screenshots` folder and add them like this:
+
+<img width="1915" height="1137" alt="image" src="https://github.com/user-attachments/assets/4e4d51b4-45c4-462f-a887-84ec16e2bcef" /># PortalTab
 
 ```md
 ![Both windows connected](screenshots/connected.png)
