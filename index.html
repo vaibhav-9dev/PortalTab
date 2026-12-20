@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PortalTab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <canvas id="world" aria-label="Physics area. Drag the ball and release to launch it."></canvas>
+
+    <header class="topbar">
+      <div>
+        <h1>PortalTab</h1>
+        <p>Two-window physics demo</p>
+      </div>
+      <div class="connection">
+        <span id="statusDot" class="status-dot"></span>
+        <span id="connectionStatus">Looking for another window</span>
+      </div>
+    </header>
+
+    <aside class="info-panel">
+      <h2>Window information</h2>
+      <dl>
+        <dt>Window ID</dt><dd id="windowId">Connecting...</dd>
+        <dt>Position / size</dt><dd id="windowMeta">Detecting...</dd>
+        <dt>Peer</dt><dd id="peerId">Not found</dd>
+        <dt>Portal</dt><dd id="portalState">Closed</dd>
+      </dl>
+    </aside>
+
+    <div class="help">
+      Drag the ball away from the direction you want it to move, then release.
+    </div>
+
+    <button id="resetButton" type="button">Reset / Spawn Ball</button>
+
+    <span class="edge-label edge-label-left" id="leftLabel">Wall</span>
+    <span class="edge-label edge-label-right" id="rightLabel">Wall</span>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
